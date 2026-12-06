@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login System</title>
+
+    <style>
+        button {
+            background-color: blue;
+            color: white;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Login Page</h2>
+
+    <input type="password" id="pwd"
+           placeholder="Enter password">
+
+    <button onclick="checkPassword()">Login</button>
+
+    <script>
+        function checkPassword() {
+
+            let password = document.getElementById("pwd").value;
+
+            if (password === "2026") {
+                alert("Login successful");
+            } else {
+                alert("Login failed");
+            }
+        }
+    </script>
+
+</body>
+
+</html>
